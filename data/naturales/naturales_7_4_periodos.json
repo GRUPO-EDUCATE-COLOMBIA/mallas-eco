@@ -7,7 +7,7 @@
     "1": [
       {
         "componente": "Entorno Vivo",
-        "estandar": "Explico las relaciones entre materia y energía en las cadenas alimentarias. Caracterizo ecosistemas y analizo el equilibrio dinámico entre sus poblaciones.",
+        "estandar": "Comparo mecanismos de obtención de energía en los seres vivos. Caracterizo ecosistemas y analizo el equilibrio dinámico entre sus poblaciones.",
         "dba": [
           "DBA-NAT-7-3 Comprende que en las cadenas y redes tróficas existen flujos de materia y energía, y los relaciona con procesos de nutrición, fotosíntesis y respiración celular."
         ],
@@ -15,7 +15,10 @@
           "NAT-7-D3-E1 Explica tipos de nutrición (autótrofa y heterótrofa) en las cadenas y redes tróficas dentro de los ecosistemas."
         ],
         "saberes": [
-          "Cadenas y redes tróficas."
+          "Flujo de materia y energía.",
+          "Nutrición autótrofa y heterótrofa.",
+          "Cadenas alimentarias",
+          "Redes tróficas y equilibro de los ecosistemas"
         ],
         "socioemocional": null,
         "diccionario": null,
@@ -24,7 +27,7 @@
       },
       {
         "componente": "Entorno Físico",
-        "estandar": "Identifico y comparo fuentes de luz, calor y sonido y su efecto sobre diferentes seres vivos. Verifico relaciones entre distancia recorrida, velocidad y fuerza involucrada en diversos tipos de movimiento.",
+        "estandar": "Relaciono energía y movimiento. Verifico relaciones entre distancia recorrida, velocidad y fuerza involucrada en diversos tipos de movimiento.",
         "dba": [
           "DBA-NAT-7-1 Comprende las formas y las transformaciones de energía en un sistema mecánico y la manera como, en los casos reales, la energía se disipa en el medio (calor, sonido)."
         ],
@@ -32,7 +35,10 @@
           "NAT-7-D1-E1 Relaciona las variables velocidad y posición para describir las formas de energía mecánica (cinética y potencial gravitacional) que tiene un cuerpo en movimiento."
         ],
         "saberes": [
-          "Velocidad y posición."
+          "Energía y sus transformaciones.",
+          "Movimiento, velocidad y oposición", 
+          "Energía cinética y potencial gravitacional",
+          "Rozamiento y disipación de la energía mecánica"
         ],
         "socioemocional": null,
         "diccionario": null,
@@ -49,7 +55,10 @@
           "N/A"
         ],
         "saberes": [
-          "Recursos naturales"
+          "Recursos naturales renovables y no renovables. ",
+          "Fuentes de energía",
+          "Aprovechamiento energético de los recursos del entorno.",
+          "Impacto ambiental y sostenibilidad"
         ],
         "socioemocional": null,
         "diccionario": null,
