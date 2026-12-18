@@ -74,11 +74,13 @@
           "DBA-NAT-7-3 Comprende que en las cadenas y redes tróficas existen flujos de materia y energía, y los relaciona con procesos de nutrición, fotosíntesis y respiración celular."
         ],
         "evidencias": [
-          "NAT-7-D3-E2 Explica la fotosíntesis como un proceso de construcción de materia orgánica a partir del aprovechamiento de la energía solar y su combinación con el dióxido de carbono del aire y el agua, y predice qué efectos sobre la composición de la atmósfera terrestre podría tener su disminución a nivel global (por ejemplo, a partir de la tala masiva de bosques).",
-          "NAT-7-D3-E3 Compara el proceso de fotosíntesis con el de respiración celular, considerando sus reactivos y productos y su función en los organismos."
-        ],
+          "NAT-7-D3-E2 Explica la fotosíntesis como un proceso de construcción de materia orgánica a partir del aprovechamiento de la energía solar y su combinación con el dióxido de carbono del aire y el agua, y predice qué efectos sobre la composición de la atmósfera terrestre podría tener su disminución a nivel global (por ejemplo, a partir de la tala masiva de bosques)."
+          ],
         "saberes": [
-          "Fotosíntesis y respiración celular"
+          "Fotosíntesis y transformación de la energía.",
+          "Fotosíntesis y composición de la atmosfera terrestre.", 
+          "Respiración celular", 
+          "Relación entre fotosíntesis y respiración celular."
         ],
         "socioemocional": null,
         "diccionario": null,
@@ -87,7 +89,7 @@
       },
       {
         "componente": "Entorno Físico",
-        "estandar": "Identifico y comparo fuentes de luz, calor y sonido y su efecto sobre diferentes seres vivos. Verifico relaciones entre distancia recorrida, velocidad y fuerza involucrada en diversos tipos de movimiento.",
+        "estandar": "Relaciono energía y movimiento.",
         "dba": [
           "DBA-NAT-7-1 Comprende las formas y las transformaciones de energía en un sistema mecánico y la manera como, en los casos reales, la energía se disipa en el medio (calor, sonido)."
         ],
@@ -96,9 +98,10 @@
           "NAT-7-D1-E3 Representa gráficamente las energías cinética y potencial gravitacional en función del tiempo."
         ],
         "saberes": [
-          "Energía mecánica (cinética Potencial)",
-          "Tipos de sistemas (caída libre, péndulo, movimiento circular)",
-          "Gráficos de energía cinética y potencial."
+          "Energía mecánica, cinética Potencial y potencial gravitatoria",
+          "Transformaciones de energía en sistemas mecánicos: caída libre, péndulo, movimiento circular",
+          "Conservación y disipación de la energía",
+          "Representación e interpretación de gráficas de energía cinética y potencial gravitacional en función del tiempo."
         ],
         "socioemocional": null,
         "diccionario": null,
@@ -115,7 +118,9 @@
           "N/A"
         ],
         "saberes": [
-          "Contaminación ambiental: Amenaza para la salud humana y los ecosistemas."
+          "Contaminación ambiental y desequilibrios energéticos de los ecosistemas.", 
+          "Tipos de contaminación ambiental y sus efectos sobre la salud humana y los ecosistemas.",
+          "Estrategias de prevención y mitigación de la contaminación ambiental."
         ],
         "socioemocional": null,
         "diccionario": null,
