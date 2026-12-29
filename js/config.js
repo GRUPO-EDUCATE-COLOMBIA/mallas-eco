@@ -37,6 +37,12 @@ window.APP_CONFIG = {
       carpeta: "ingles", 
       prefijo: "ingles" 
     },
+    "filosofia": { 
+      nombre: "Filosofía", 
+      color: "#FBBB21", 
+      carpeta: "filosofia", 
+      prefijo: "filosofia" 
+    },
     "proyecto-socioemocional": { 
       nombre: "Proyecto Socioemocional", 
       color: "#9B7BB6", 
