@@ -1,0 +1,266 @@
+{
+  "area": "Filosofía",
+  "grado": "11",
+  "tipo_malla": "4_periodos",
+  "numero_periodos": 4,
+  "intensidad_semanal_horas": 2,
+  "periodos": {
+    "1": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-01: Competencia Crítica (Doc. 14) ↔ Identifica y entiende los contenidos locales (Saber 11 2027-1, Afirmación a)",
+          "CF-LC-02: Competencia Crítica y Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 1: Reconocer cómo se construyen, justifican y delimitan los enunciados filosóficos y científicos en textos continuos y discontinuos para fortalecer la lectura crítica."
+        ],
+        "evidencias": [
+          "Identifica tesis, definiciones y términos técnicos en fragmentos filosóficos breves (Saber 11 2027-1, Evidencia 1.1).",
+          "Reconoce la función de conectores, premisas y conclusiones en la estructura argumentativa del texto (Saber 11 2027-1, Evidencias 2.1 y 2.3)."
+        ],
+        "saberes": [
+          "Doxa y episteme: distinción entre opinión cotidiana y justificación racional en columnas, debates públicos y ciclos electorales",
+          "Falacias formales e informales: auditoría de titulares, cadenas causales y respuestas generadas por IA en Colombia y el mundo",
+          "Criterios de verdad y falsabilidad: contraste de afirmaciones en textos expositivos y científicos breves",
+          "Glosario: doxa, episteme, premisa, conclusión, falacia, falsabilidad, posverdad, sesgo algorítmico"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-02: Competencia Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 2: Analizar las tensiones entre autonomía, norma y poder en dilemas éticos y políticos contemporáneos a partir de argumentos en pugna."
+        ],
+        "evidencias": [
+          "Identifica y caracteriza las diferentes voces, posturas e intereses presentes en un dilema ético-político (Saber 11 2027-1, Evidencia 2.2)."
+        ],
+        "saberes": [
+          "Autonomía y heteronomía moral: análisis de casos de obediencia, responsabilidad y gobernanza en entornos digitales",
+          "Contrato social y legitimidad: contraste de posturas sobre ley, autoridad, instituciones y bienes públicos en textos argumentativos",
+          "Glosario: autonomía, heteronomía, legitimidad, contrato social, deliberación, bien común"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-03: Competencia Creativa (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 3: Interpretar símbolos, narrativas y discursos culturales como construcciones históricas y valorativas."
+        ],
+        "evidencias": [
+          "Relaciona elementos visuales y verbales en caricaturas, infografías o piezas mediáticas para inferir su sentido global (Saber 11 2027-1, Evidencia 2.5)."
+        ],
+        "saberes": [
+          "Mito, metáfora y símbolo: lectura crítica de caricaturas políticas, infografías y narrativas culturales vigentes",
+          "Glosario: metáfora, símbolo, hermenéutica, imaginario, texto discontinuo"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ],
+    "2": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-03: Competencia Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 1: Evaluar la validez, los presupuestos y las implicaciones de enunciados filosóficos y técnicos en contextos digitales."
+        ],
+        "evidencias": [
+          "Establece la validez e implicaciones de un enunciado argumentativo o expositivo a partir de la evidencia textual (Saber 11 2027-1, Evidencia 3.1)."
+        ],
+        "saberes": [
+          "Giro lingüístico y actos de habla: identificación de presupuestos y efectos pragmáticos en discursos públicos y campañas",
+          "Racionalidad técnica e IA: evaluación crítica de límites epistémicos, automatización del juicio y desinformación",
+          "Glosario: presupuesto, implicación, acto de habla, pragmática, tecnocracia"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-02: Competencia Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)",
+          "CF-LC-03: Competencia Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 2: Contrastar concepciones de justicia, equidad y derechos frente a conflictos sociales y tecnológicos contemporáneos."
+        ],
+        "evidencias": [
+          "Reconoce contenidos valorativos y estrategias discursivas en textos sobre justicia y ciudadanía (Saber 11 2027-1, Evidencias 3.3 y 3.4)."
+        ],
+        "saberes": [
+          "Justicia distributiva y equidad: lectura comparada de argumentos sobre desigualdad, mérito, transición económica y garantía de derechos",
+          "Vigilancia y ciudadanía digital: análisis de privacidad, consentimiento, datos biométricos y control institucional",
+          "Glosario: equidad, justicia distributiva, alteridad, biopolítica, ciudadanía digital"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-03: Competencia Creativa (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 3: Examinar cómo la industria cultural y los formatos mediáticos configuran gustos, identidades y tensiones sociales."
+        ],
+        "evidencias": [
+          "Establece relaciones entre un texto estético o cultural y otros textos o enunciados de su contexto (Saber 11 2027-1, Evidencia 3.2)."
+        ],
+        "saberes": [
+          "Industria cultural y estética cotidiana: contraste entre creación crítica, entretenimiento masivo, creadores digitales y algoritmia",
+          "Glosario: industria cultural, mímesis, gusto estético, canon, enajenación"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ],
+    "3": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-02: Competencia Crítica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 1: Relacionar marcos epistemológicos diversos con problemas de interpretación textual en pruebas tipo Saber 11."
+        ],
+        "evidencias": [
+          "Identifica y caracteriza las ideas o afirmaciones centrales y secundarias en textos filosóficos continuos (Saber 11 2027-1, Evidencia 2.4)."
+        ],
+        "saberes": [
+          "Pluralismo epistemológico y saberes situados: lectura de fragmentos sobre ciencia, geopolítica, historia y cultura",
+          "Glosario: paradigma, contextualización, intertextualidad, relativismo, objetividad"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-03: Competencia Dialógica y Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 2: Contextualizar debates sobre paz, memoria, pluralismo y bioética evaluando la solidez de las razones presentadas."
+        ],
+        "evidencias": [
+          "Contextualiza adecuadamente un texto filosófico o ciudadano y evalúa la pertinencia de sus posturas (Saber 11 2027-1, Evidencias 3.5 y 3.1)."
+        ],
+        "saberes": [
+          "Ética aplicada y bioética: análisis de argumentos sobre vida, dignidad, emergencia climática y responsabilidad pública",
+          "Pluralismo y memoria: contraste de perspectivas sobre conflicto, reconciliación, migración y deliberación democrática",
+          "Glosario: bioética, pluralismo, memoria histórica, deontología, utilitarismo"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-01: Competencia Crítica (Doc. 14) ↔ Identifica y entiende los contenidos locales (Saber 11 2027-1, Afirmación a)"
+        ],
+        "dba": [
+          "Propósito 3: Reconocer matices expresivos y referencias culturales explícitas en obras literarias y filosóficas latinoamericanas."
+        ],
+        "evidencias": [
+          "Identifica elementos locales, voces y referencias explícitas en fragmentos literarios o filosóficos breves (Saber 11 2027-1, Evidencias 1.1 y 1.2)."
+        ],
+        "saberes": [
+          "Pensamiento latinoamericano y creación: lectura de ensayos, crónicas y música sobre identidad, territorio y emancipación",
+          "Glosario: emancipación, decolonialidad, polifonía, ironía, crónica"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ],
+    "4": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-03: Competencia Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 1: Sintetizar estrategias de auditoría argumentativa para resolver reactivos filosóficos de Lectura Crítica con precisión."
+        ],
+        "evidencias": [
+          "Evalúa estrategias discursivas y selecciona la inferencia más sólida respaldada estrictamente en el texto (Saber 11 2027-1, Evidencias 3.1 y 3.4)."
+        ],
+        "saberes": [
+          "Protocolo de lectura filosófica: contraste entre tesis, contraargumento, paráfrasis y distractor en simulacros y textos híbridos",
+          "Glosario: tesis, contraargumento, inferencia, paráfrasis, validez"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-02: Competencia Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 2: Integrar criterios éticos y ciudadanos en la defensa escrita de posturas frente a problemas de interés público."
+        ],
+        "evidencias": [
+          "Articula argumentos de distintas secciones de un texto para sostener o refutar una postura ciudadana (Saber 11 2027-1, Evidencias 2.3 y 3.2)."
+        ],
+        "saberes": [
+          "Disertación ética y proyecto de vida: formulación de tesis fundamentadas sobre responsabilidad social, transición digital y futuro",
+          "Glosario: disertación, coherencia, consenso, disenso, corresponsabilidad"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-03: Competencia Creativa (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 3: Conectar la experiencia estética y filosófica con la evaluación crítica de discursos contemporáneos sobre el sentido humano."
+        ],
+        "evidencias": [
+          "Contextualiza y valora críticamente textos culturales y filosóficos en síntesis argumentativas breves (Saber 11 2027-1, Evidencias 3.3 y 3.5)."
+        ],
+        "saberes": [
+          "Síntesis hermenéutica: comentario crítico de textos filosóficos cortos articulando forma, sentido y contexto",
+          "Glosario: síntesis, exégesis, sentido, contingencia, crítica"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ]
+  }
+}

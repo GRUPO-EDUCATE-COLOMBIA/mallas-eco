@@ -1,0 +1,209 @@
+{
+  "area": "Filosofía",
+  "grado": "10",
+  "tipo_malla": "3_periodos",
+  "numero_periodos": 3,
+  "intensidad_semanal_horas": 2,
+  "periodos": {
+    "1": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-01: Competencia Crítica (Doc. 14) ↔ Identifica y entiende los contenidos locales (Saber 11 2027-1, Afirmación a)",
+          "CF-LC-02: Competencia Crítica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 1: Diferenciar el saber filosófico, el conocimiento científico y la opinión cotidiana, y analizar la estructura lógica de los argumentos en textos breves."
+        ],
+        "evidencias": [
+          "Entiende el significado literal y contextual de términos clave en textos introductorios de filosofía (Saber 11 2027-1, Evidencia 1.1).",
+          "Identifica tesis explícitas y posturas básicas en columnas de opinión o relatos breves (Saber 11 2027-1, Evidencia 1.2).",
+          "Comprende la estructura formal de un texto y la función de cada párrafo en la idea global (Saber 11 2027-1, Evidencia 2.1).",
+          "Identifica relaciones de causa, oposición o consecuencia entre premisas y conclusiones (Saber 11 2027-1, Evidencia 2.3)."
+        ],
+        "saberes": [
+          "Mito, logos y asombro: contraste entre relatos fundacionales, explicaciones científicas y cadenas de WhatsApp o TikTok",
+          "Doxa y episteme: identificación de afirmaciones sin soporte frente a evidencias verificables en noticias de Colombia y el mundo",
+          "Racionalismo, empirismo y duda metódica: contraste entre deducción, observación y verificación de resúmenes automáticos por IA",
+          "Falacias cotidianas: detección de ad hominem, hombre de paja y falsa analogía en debates electorales, deportivos y redes sociales",
+          "Glosario: asombro, doxa, episteme, tesis, evidencia, argumento, contexto, deducción, inducción, premisa, falacia, escepticismo, verificación"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-02: Competencia Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)",
+          "CF-LC-03: Competencia Crítica y Dialógica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 2: Reconocer cómo se relacionan la libertad, las normas y los fundamentos éticos (virtud, deber y consecuencias) en dilemas cotidianos y digitales."
+        ],
+        "evidencias": [
+          "Identifica y caracteriza las diferentes voces, roles y conflictos presentes en un caso o diálogo breve (Saber 11 2027-1, Evidencia 2.2).",
+          "Establece la validez e implicaciones de un juicio moral expuesto en un texto argumentativo (Saber 11 2027-1, Evidencia 3.1)."
+        ],
+        "saberes": [
+          "Libertad y determinismo: análisis de decisiones juveniles frente a presiones de grupo, algoritmos de recomendación y expectativas familiares",
+          "Norma y obediencia: lectura de casos sobre manuales de convivencia, espacio público y autorregulación en comunidades virtuales",
+          "Ética de la virtud, deontología y utilitarismo: aplicación a dilemas de honestidad académica, uso de IA generativa y bienestar colectivo",
+          "Glosario: libertad, determinismo, norma, agencia, convivencia, responsabilidad, virtud, deber, utilitarismo, consecuencia, dignidad, dilema"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-02: Competencia Creativa (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)",
+          "CF-LC-03: Competencia Creativa (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 3: Interpretar símbolos, metáforas y criterios de gusto frente a la estandarización cultural contemporánea."
+        ],
+        "evidencias": [
+          "Reconoce la relación entre elementos gráficos, títulos y texto en caricaturas, memes o infografías (Saber 11 2027-1, Evidencia 2.5).",
+          "Reconoce contenidos valorativos y juicios estéticos implícitos en reseñas o ensayos breves (Saber 11 2027-1, Evidencia 3.3)."
+        ],
+        "saberes": [
+          "Símbolo y alegoría: lectura comparada de la caverna clásica con narrativas visuales, videojuegos y cine actual",
+          "Juicio de gusto y originalidad: discusión sobre autoría, plagio, arte urbano colombiano y contenidos sintéticos",
+          "Glosario: alegoría, símbolo, imagen, sentido, texto discontinuo, gusto, originalidad, autoría, canon, valor estético"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ],
+    "2": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-02: Competencia Crítica y Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 1: Distinguir ideas principales, secundarias y matices de lenguaje en textos filosóficos, científicos y periodísticos."
+        ],
+        "evidencias": [
+          "Identifica y caracteriza las afirmaciones centrales y secundarias en textos informativos o filosóficos (Saber 11 2027-1, Evidencia 2.4)."
+        ],
+        "saberes": [
+          "Lenguaje, verdad y posverdad: análisis de eufemismos, encuadres noticiosos y desinformación en crisis ambientales o económicas",
+          "Glosario: encuadre, eufemismo, posverdad, inferencia, objetividad"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-02: Competencia Dialógica (Doc. 14) ↔ Comprende cómo se articulan las partes de un texto para darle un sentido global (Saber 11 2027-1, Afirmación b)"
+        ],
+        "dba": [
+          "Propósito 2: Comprender la relación entre condición humana, territorio, desigualdad y participación democrática."
+        ],
+        "evidencias": [
+          "Relaciona posturas de distintos actores sociales en textos sobre problemáticas territoriales o ciudadanas (Saber 11 2027-1, Evidencias 2.2 y 2.3)."
+        ],
+        "saberes": [
+          "Antropología política y ciudadanía: lectura de textos sobre migración, transición energética, brecha digital y participación juvenil",
+          "Glosario: ciudadanía, alteridad, exclusión, esfera pública, consenso"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-01: Competencia Crítica (Doc. 14) ↔ Identifica y entiende los contenidos locales (Saber 11 2027-1, Afirmación a)"
+        ],
+        "dba": [
+          "Propósito 3: Ubicar referentes culturales, regionales y temporales explícitos en textos literarios y ensayos breves."
+        ],
+        "evidencias": [
+          "Reconoce expresiones locales, referencias culturales y relaciones explícitas en fragmentos literarios o filosóficos (Saber 11 2027-1, Evidencia 1.1)."
+        ],
+        "saberes": [
+          "Cuerpo, memoria y territorio: análisis de crónicas, música y literatura del Caribe y América Latina sobre identidad",
+          "Glosario: memoria, corporeidad, identidad, crónica, regionalismo"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ],
+    "3": [
+      {
+        "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+        "estandar": [
+          "CF-LC-03: Competencia Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 1: Evaluar estrategias discursivas y supuestos ocultos en textos filosóficos cortos como preparación base para 11.°."
+        ],
+        "evidencias": [
+          "Reconoce estrategias discursivas y evalúa la solidez de las razones presentadas frente a distractores (Saber 11 2027-1, Evidencias 3.1 y 3.4)."
+        ],
+        "saberes": [
+          "Auditoría de argumentos: contraste entre tesis, contraargumento, paráfrasis y presupuestos en talleres tipo Saber 11",
+          "Glosario: supuesto, contraargumento, paráfrasis, estrategia discursiva, validez"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "EPC - Ética, Política y Ciudadanía Digital",
+        "estandar": [
+          "CF-LC-03: Competencia Dialógica y Crítica (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 2: Contextualizar debates éticos y ambientales contemporáneos contrastando posturas con rigor argumentativo."
+        ],
+        "evidencias": [
+          "Contextualiza adecuadamente un texto y relaciona su postura con debates sociales o ambientales actuales (Saber 11 2027-1, Evidencias 3.2 y 3.5)."
+        ],
+        "saberes": [
+          "Ética ambiental y futuro: lectura crítica de posturas sobre cambio climático, consumo sostenible y justicia intergeneracional",
+          "Glosario: sostenibilidad, corresponsabilidad, justicia intergeneracional, deliberación, postura"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      },
+      {
+        "componente": "ECS - Estética, Cultura y Sentido",
+        "estandar": [
+          "CF-LC-03: Competencia Creativa (Doc. 14) ↔ Reflexiona a partir de un texto y evalúa su contenido (Saber 11 2027-1, Afirmación c)"
+        ],
+        "dba": [
+          "Propósito 3: Sintetizar el sentido global y el valor crítico de textos filosóficos y culturales breves en producciones escritas cortas."
+        ],
+        "evidencias": [
+          "Evalúa el contenido valorativo de un texto y justifica una interpretación coherente con la evidencia del fragmento (Saber 11 2027-1, Evidencias 3.3 y 3.5)."
+        ],
+        "saberes": [
+          "Comentario filosófico breve: articulación de problema, tesis, objeción y sentido vital a partir de fragmentos primarios",
+          "Glosario: síntesis, objeción, exégesis, sentido, autonomía"
+        ],
+        "socioemocional": null,
+        "diccionario": null,
+        "tareas_dce": null,
+        "fuente": null
+      }
+    ]
+  }
+}

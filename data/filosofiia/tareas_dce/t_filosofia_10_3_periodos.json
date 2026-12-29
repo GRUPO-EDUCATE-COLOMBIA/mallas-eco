@@ -1,0 +1,212 @@
+{
+  "area": "Filosofía",
+  "grado": "10",
+  "nombre_archivo": "t_filosofia_10_3_periodos.json",
+  "intensidad_semanal_horas": 2,
+  "periodos": [
+    {
+      "periodo_id": 1,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Detector de Humo y Lógica Aplicada",
+            "un_reto_sugerido": "Auditar en parejas una cadena viral de redes, un resumen generado por IA y un fragmento filosófico breve para separar doxa, episteme, falacias y estructura lógica.",
+            "ruta_de_exploracion": {
+              "explorar": "Semáforo de afirmaciones y caza de conectores: marcar tesis explícitas, datos verificables y conectores de causa, oposición o conclusión.",
+              "visual": "Esquema dual (Mito/Doxa vs. Episteme/Evidencia) conectado con un árbol lógico mínimo (Premisas → Conclusión).",
+              "produccion": "Ficha de lectura crítica de 6 líneas que identifique tesis, término clave y reescriba un argumento falaz en una formulación válida."
+            },
+            "para_pensar": [
+              "¿Qué diferencia hay entre que una idea circule masivamente en redes y que esté bien justificada?",
+              "¿Por qué un argumento persuasivo puede fallar en su estructura lógica o en la verificación de sus fuentes?"
+            ],
+            "pistas_del_exito": [
+              "Distingue con precisión doxa, episteme y contexto en textos cortos.",
+              "Explica la función de cada párrafo o conector en el sentido global del texto."
+            ],
+            "un_refuerzo": "Resolver 3 micro-ítems de comprensión literal y detectar 2 falacias cotidianas (ad hominem o falsa analogía)."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Tribunal de Marcos Éticos y Libertad",
+            "un_reto_sugerido": "Analizar un caso de convivencia, honestidad académica o uso de IA generativa aplicando tres lentes (virtud, deber y consecuencias) para evaluar la validez de un juicio moral.",
+            "ruta_de_exploracion": {
+              "explorar": "Mapa de voces: identificar quiénes participan en el dilema, qué normas invocan y qué conflicto de intereses se disputa.",
+              "visual": "Matriz 3x2 que cruce libertad/agencia, norma institucional y puntos ciegos de cada marco ético.",
+              "produccion": "Dictamen breve (8 líneas) que evalúe la validez e implicaciones de una postura moral anclada en el texto."
+            },
+            "para_pensar": [
+              "¿Hasta qué punto somos libres cuando algoritmos y presiones sociales condicionan nuestras elecciones?",
+              "¿Cuándo una acción correcta por sus consecuencias sigue siendo problemática por el medio usado?"
+            ],
+            "pistas_del_exito": [
+              "Caracteriza voces, roles y conflictos presentes en un caso o diálogo breve.",
+              "Establece validez e implicaciones de un juicio moral con base en evidencia textual."
+            ],
+            "un_refuerzo": "Completar una tabla de 3 filas (Actor / Marco ético / Consecuencia) a partir de un dilema escolar."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Curaduría Discontinua: Alegoría y Originalidad",
+            "un_reto_sugerido": "Contrastar una caricatura, meme o infografía con una reseña de arte urbano colombiano o contenidos sintéticos para inferir su sentido global y sus juicios de valor.",
+            "ruta_de_exploracion": {
+              "explorar": "Lectura por capas: listar primero elementos gráficos y encuadres; luego subrayar adjetivos o valoraciones estéticas implícitas.",
+              "visual": "Cuadro de cruce entre pista visual/verbal, criterio de gusto (originalidad, canon, autoría) e intención del autor.",
+              "produccion": "Nota curatorial breve (6–8 líneas) que justifique la inferencia global y el valor estético sin apelar solo al gusto personal."
+            },
+            "para_pensar": [
+              "¿Cómo cambia el sentido de un símbolo o sátira al sacarlo de su contexto original?",
+              "¿Qué define la autoría y la autenticidad en la era de los contenidos sintéticos?"
+            ],
+            "pistas_del_exito": [
+              "Relaciona elementos gráficos y verbales para sustentar la idea global del texto discontinuo.",
+              "Reconoce contenidos valorativos y presupuestos estéticos en reseñas o ensayos breves."
+            ],
+            "un_refuerzo": "Comparar dos piezas discontinuas sobre el mismo tema y redactar una pregunta crítica."
+          }
+        }
+      ]
+    },
+    {
+      "periodo_id": 2,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Lupa de Encuadres y Posverdad",
+            "un_reto_sugerido": "Comparar dos notas breves sobre un mismo problema ambiental o económico para distinguir ideas centrales, secundarias, eufemismos y encuadres.",
+            "ruta_de_exploracion": {
+              "explorar": "Inventariar eufemismos, metáforas y cifras sin contextualizar en ambos textos.",
+              "visual": "Tabla de contraste: Idea principal / Ideas secundarias / Encuadre o tono predominante.",
+              "produccion": "Síntesis objetiva que explique cómo el encuadre orienta la inferencia del lector."
+            },
+            "para_pensar": [
+              "¿Cómo puede un texto presentar datos ciertos y aun así inducir una conclusión sesgada?",
+              "¿Qué funciones cumplen los eufemismos en el debate público?"
+            ],
+            "pistas_del_exito": [
+              "Identifica y caracteriza afirmaciones centrales y secundarias en textos expositivos o filosóficos.",
+              "Reconoce el efecto del lenguaje en la construcción de verosimilitud."
+            ],
+            "un_refuerzo": "Reemplazar 3 eufemismos de un párrafo por formulaciones descriptivas neutras."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Cartografía de Actores: Territorio y Brecha",
+            "un_reto_sugerido": "Analizar un texto breve sobre migración, transición energética o brecha digital relacionando posturas de distintos actores sociales y territoriales.",
+            "ruta_de_exploracion": {
+              "explorar": "Identificar quién habla en el fragmento, qué demanda y qué supuesto de ciudadanía sostiene.",
+              "visual": "Mapa de relaciones entre territorio, exclusión, esfera pública y participación.",
+              "produccion": "Nota de análisis que contraste dos posturas en tensión dentro del mismo texto."
+            },
+            "para_pensar": [
+              "¿Por qué una medida puede parecer justa en abstracto y resultar excluyente en un territorio concreto?",
+              "¿Qué exige la participación democrática frente a la brecha digital?"
+            ],
+            "pistas_del_exito": [
+              "Relaciona posturas de distintos actores sociales a partir de pistas textuales.",
+              "Articula categorías de ciudadanía y alteridad sin distorsionar el fragmento."
+            ],
+            "un_refuerzo": "Responder 2 preguntas de relación entre párrafos sobre un caso de participación juvenil."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Archivo Vivo: Caribe, Memoria y Cuerpo",
+            "un_reto_sugerido": "Leer un fragmento de crónica, canción o ensayo latinoamericano y ubicar marcas temporales, espaciales y culturales explícitas que configuran identidad.",
+            "ruta_de_exploracion": {
+              "explorar": "Rastrear anclas locales: topónimos, modismos, referencias históricas y silencios del pasaje.",
+              "visual": "Ficha de contexto que conecte memoria colectiva, corporeidad y experiencia cotidiana.",
+              "produccion": "Comentario local de 5 líneas que explique el valor de una referencia cultural dentro del texto."
+            },
+            "para_pensar": [
+              "¿Cómo conserva una crónica o canción memorias que los relatos oficiales suelen omitir?",
+              "¿Qué cambia al leer un autor latinoamericano desde nuestro propio territorio?"
+            ],
+            "pistas_del_exito": [
+              "Reconoce expresiones locales y relaciones explícitas en fragmentos literarios o filosóficos.",
+              "Evita extrapolar datos no respaldados por el fragmento."
+            ],
+            "un_refuerzo": "Elaborar un glosario contextual de 4 expresiones del fragmento trabajado."
+          }
+        }
+      ]
+    },
+    {
+      "periodo_id": 3,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Simulacro Comentado: Auditoría de Claves",
+            "un_reto_sugerido": "Resolver en parejas 4 preguntas tipo Saber 11 sobre un texto filosófico corto y documentar por qué cada distractor falla (contradicción, extrapolación o irrelevancia).",
+            "ruta_de_exploracion": {
+              "explorar": "Subrayar tesis, contraargumento y supuestos antes de revisar las opciones A, B, C y D.",
+              "visual": "Semáforo de opciones: clave sustentada vs. paráfrasis incompleta vs. supuesto no dicho.",
+              "produccion": "Protocolo de respuesta que justifique la inferencia más sólida estrictamente desde el texto."
+            },
+            "para_pensar": [
+              "¿Cuál es el error más frecuente al elegir un distractor en preguntas filosóficas?",
+              "¿Cómo distinguir una inferencia válida de una opinión personal del lector?"
+            ],
+            "pistas_del_exito": [
+              "Reconoce estrategias discursivas y evalúa la solidez de las razones.",
+              "Sustenta cada descarte con evidencia explícita o inferencia autorizada."
+            ],
+            "un_refuerzo": "Corregir la justificación errónea de un compañero usando el texto base."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Mesa de Futuro: Ética y Responsabilidad Ambiental",
+            "un_reto_sugerido": "Contrastar dos posturas breves sobre cambio climático, consumo sostenible y justicia intergeneracional para formular una tesis argumentada.",
+            "ruta_de_exploracion": {
+              "explorar": "Ubicar el supuesto oculto sobre progreso, costo y corresponsabilidad en cada postura.",
+              "visual": "Balanzas de impacto: corto plazo vs. largo plazo / interés privado vs. bien común.",
+              "produccion": "Párrafo argumentativo con tesis, razón textual, objeción prevista y cierre contextualizado."
+            },
+            "para_pensar": [
+              "¿Qué obligación moral tenemos hacia generaciones futuras?",
+              "¿Cómo equilibrar sostenibilidad ambiental y necesidades económicas inmediatas?"
+            ],
+            "pistas_del_exito": [
+              "Contextualiza adecuadamente el texto y lo vincula con debates actuales.",
+              "Mantiene coherencia entre tesis, evidencia y límite del argumento."
+            ],
+            "un_refuerzo": "Escribir un contraargumento plausible a la propia postura inicial."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Bitácora de Cierre: Disertación Relámpago",
+            "un_reto_sugerido": "Elaborar un comentario filosófico breve (150–200 palabras) a partir de un fragmento primario que articule problema, postura, objeción y sentido.",
+            "ruta_de_exploracion": {
+              "explorar": "Seleccionar un fragmento del año que haya generado mayor duda y formular su pregunta nuclear.",
+              "visual": "Esquema de 4 bloques: Problema → Tesis → Objeción → Sentido/Evaluación.",
+              "produccion": "Disertación breve revisada con rúbrica de coherencia y fidelidad textual."
+            },
+            "para_pensar": [
+              "¿Qué pregunta filosófica queda abierta para llevar a grado 11.°?",
+              "¿Cómo cambió su lectura argumentativa desde el primer periodo?"
+            ],
+            "pistas_del_exito": [
+              "Evalúa el contenido valorativo y justifica una interpretación coherente.",
+              "Integra forma, sentido y contexto sin caer en resumen enciclopédico."
+            ],
+            "un_refuerzo": "Intercambiar borradores y marcar una afirmación que necesite mayor sustento."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "area": "Filosofía",
+  "grado": "11",
+  "nombre_archivo": "t_filosofia_11_4_periodos.json",
+  "periodos": [
+    {
+      "periodo_id": 1,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Auditoría de Verdad: Premisas, Redes e IA",
+            "un_reto_sugerido": "Someter a prueba un fragmento filosófico, un titular electoral o mediático y una respuesta de IA para distinguir doxa, episteme, falacias y criterios de falsabilidad.",
+            "ruta_de_exploracion": {
+              "explorar": "Despiece de 3 afirmaciones: marcar qué parte es dato verificable, qué parte es inferencia y qué parte es valoración no sustentada.",
+              "visual": "Esquema de cadena lógica (Premisas → Conectores → Conclusión) señalando dónde se quiebra la validez.",
+              "produccion": "Informe breve de auditoría que justifique la estructura argumentativa del texto continuo."
+            },
+            "para_pensar": [
+              "¿Por qué un argumento técnicamente sofisticado puede seguir siendo falso o engañoso?",
+              "¿Qué cambia en la exigencia de prueba cuando el texto proviene de un algoritmo?"
+            ],
+            "pistas_del_exito": [
+              "Identifica tesis, definiciones y términos técnicos en fragmentos filosóficos breves.",
+              "Reconoce el papel de conectores y premisas en la articulación global del texto."
+            ],
+            "un_refuerzo": "Clasificar 4 conectores argumentativos (adversativos, causales, concesivos y consecutivos) en un párrafo."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Mesa del Contrato: Norma, Poder y Consentimiento",
+            "un_reto_sugerido": "Debatir un dilema sobre legitimidad institucional, bienes públicos o gobernanza digital contrastando posturas en tensión dentro de un texto.",
+            "ruta_de_exploracion": {
+              "explorar": "Cruce de actores: identificar quién exige obediencia, quién reclama derechos y qué presupuesto de justicia defiende cada voz.",
+              "visual": "Matriz de tensión entre autonomía moral, heteronomía y legitimidad política.",
+              "produccion": "Síntesis comparativa que exponga los argumentos en pugna sin reducirlos a consignas."
+            },
+            "para_pensar": [
+              "¿Qué hace que una ley o plataforma digital sea legal pero no necesariamente legítima?",
+              "¿Cuándo el cuidado del bien común exige limitar una preferencia individual?"
+            ],
+            "pistas_del_exito": [
+              "Caracteriza con precisión las voces, posturas e intereses del dilema.",
+              "Sustenta la lectura en el texto antes de emitir valoración personal."
+            ],
+            "un_refuerzo": "Redactar dos preguntas de contraste entre posturas contractualistas o de ciudadanía."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Decodificador Discontinuo: Símbolo y Sátira",
+            "un_reto_sugerido": "Analizar una caricatura política o infografía contemporánea articulando metáforas, encuadres y contexto histórico para inferir su tesis global.",
+            "ruta_de_exploracion": {
+              "explorar": "Lectura por capas: observar primero contrastes visuales, proporciones y símbolos antes de leer el pie de foto.",
+              "visual": "Mapa de correlación entre elemento gráfico, referencia cultural y postura del autor.",
+              "produccion": "Micro-análisis de 6 líneas que explique cómo la pieza construye sentido crítico."
+            },
+            "para_pensar": [
+              "¿Qué crítica política o social logra comunicar una viñeta que un editorial largo a veces diluye?",
+              "¿Cómo influye el conocimiento previo del lector en la interpretación de una metáfora?"
+            ],
+            "pistas_del_exito": [
+              "Integra información visual y verbal para derivar el sentido global.",
+              "Descarta lecturas literales o fuera de contexto."
+            ],
+            "un_refuerzo": "Comparar dos piezas discontinuas sobre el mismo fenómeno y señalar su estrategia retórica."
+          }
+        }
+      ]
+    },
+    {
+      "periodo_id": 2,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Pragmática al Descubierto: Actos de Habla y Límites",
+            "un_reto_sugerido": "Evaluar la validez, los presupuestos y las implicaciones de un discurso público o técnico analizando qué 'hace' el lenguaje más allá de lo que dice.",
+            "ruta_de_exploracion": {
+              "explorar": "Subrayar verbos performativos, promesas, advertencias y presupuestos implícitos en un fragmento breve.",
+              "visual": "Diagrama de implicación: Enunciado → Supuesto no dicho → Consecuencia probable.",
+              "produccion": "Dictamen crítico que valide o refute una implicación del texto con base en evidencia."
+            },
+            "para_pensar": [
+              "¿Qué se da por sentado cuando un discurso presenta la automatización como inevitable?",
+              "¿Cómo distinguir una implicación lógica del texto de una suposición del lector?"
+            ],
+            "pistas_del_exito": [
+              "Establece validez e implicaciones de un enunciado argumentativo o expositivo.",
+              "Identifica límites epistémicos en textos sobre ciencia y tecnología."
+            ],
+            "un_refuerzo": "Explicitar 2 presupuestos ocultos en un comunicado institucional o publicitario."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Justicia en Disputa: Equidad, Datos y Derechos",
+            "un_reto_sugerido": "Contrastar argumentos sobre justicia distributiva, desigualdad y privacidad/biometría para identificar estrategias discursivas y cargas valorativas.",
+            "ruta_de_exploracion": {
+              "explorar": "Marcar términos cargados de valor (mérito, riesgo, seguridad, equidad) y determinar a qué postura favorecen.",
+              "visual": "Cuadro comparativo entre criterios de equidad, eficiencia técnica y protección de derechos.",
+              "produccion": "Párrafo evaluativo que analice la solidez y los puntos ciegos de una postura sobre ciudadanía digital."
+            },
+            "para_pensar": [
+              "¿Puede un sistema de vigilancia ser eficiente y, al mismo tiempo, erosionar la autonomía democrática?",
+              "¿Qué criterios de justicia resultan más defendibles ante brechas sociales persistentes?"
+            ],
+            "pistas_del_exito": [
+              "Reconoce contenidos valorativos y estrategias discursivas en textos ciudadanos.",
+              "Articula partes del texto para evaluar la pertinencia del argumento."
+            ],
+            "un_refuerzo": "Responder 2 ítems de evaluación de postura sobre un dilema de equidad y tecnología."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Intertextualidad Cultural: Canon, Algoritmo y Mercado",
+            "un_reto_sugerido": "Conectar un ensayo o reseña sobre industria cultural con otra obra, crónica o debate mediático para examinar cómo se producen gustos y hegemonías.",
+            "ruta_de_exploracion": {
+              "explorar": "Ubicar citas, alusiones o referencias implícitas a otras épocas, géneros o plataformas.",
+              "visual": "Red de relaciones entre obra/pieza, mercado de atención y tensión de sentido.",
+              "produccion": "Comentario intertextual breve que contraste creación crítica y consumo estandarizado."
+            },
+            "para_pensar": [
+              "¿Qué ocurre con el sentido crítico de una obra cuando su circulación depende de métricas de retención?",
+              "¿Cómo dialoga la estética contemporánea con la idea de enajenación o resistencia?"
+            ],
+            "pistas_del_exito": [
+              "Establece relaciones pertinentes entre el texto y otros enunciados o contextos.",
+              "Sostiene una lectura crítica sin caer en nostalgia ni esnobismo."
+            ],
+            "un_refuerzo": "Redactar una tesis comparativa en una oración entre dos piezas culturales."
+          }
+        }
+      ]
+    },
+    {
+      "periodo_id": 3,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Mapas de Saberes: Ciencia, Historia y Contexto",
+            "un_reto_sugerido": "Leer un texto filosófico continuo sobre pluralismo epistemológico y diferenciar tesis centrales, matices secundarios y alcance del marco teórico.",
+            "ruta_de_exploracion": {
+              "explorar": "Numerar párrafos y asignar a cada uno una función (plantea problema, delimita marco, objeta, concluye).",
+              "visual": "Esquema jerárquico de afirmaciones centrales vs. ejemplos o salvedades.",
+              "produccion": "Resumen analítico que conserve las condiciones y límites del autor."
+            },
+            "para_pensar": [
+              "¿Por qué dos disciplinas pueden estudiar el mismo fenómeno social con criterios distintos de validez?",
+              "¿Qué riesgo implica confundir pluralismo epistemológico con relativismo absoluto?"
+            ],
+            "pistas_del_exito": [
+              "Caracteriza ideas centrales y secundarias en textos filosóficos continuos.",
+              "Respeta el marco de referencia del texto al interpretar."
+            ],
+            "un_refuerzo": "Identificar la oración que resume la salvedad o límite de un argumento."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Foro de Bioética, Paz y Memoria",
+            "un_reto_sugerido": "Contextualizar un texto sobre bioética, emergencia climática, migración o reconciliación y evaluar la solidez de las razones presentadas.",
+            "ruta_de_exploracion": {
+              "explorar": "Ubicar el contexto histórico, jurídico o ético que da sentido al problema planteado.",
+              "visual": "Tabla de contraste entre principios deontológicos, consecuencias y deberes de memoria.",
+              "produccion": "Evaluación argumentativa breve que señale fortalezas y límites de la postura analizada."
+            },
+            "para_pensar": [
+              "¿Cómo se equilibran verdad, reparación y convivencia en escenarios de conflicto prolongado?",
+              "¿Qué exige la bioética cuando la capacidad técnica supera el consenso social?"
+            ],
+            "pistas_del_exito": [
+              "Contextualiza adecuadamente el texto filosófico o ciudadano.",
+              "Evalúa la pertinencia de las razones con base en el fragmento."
+            ],
+            "un_refuerzo": "Formular una objeción fundamentada a una postura bioética o de política pública."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Voces del Sur: Ensayo, Crónica y Emancipación",
+            "un_reto_sugerido": "Rastrear voces, registros irónicos y referentes culturales explícitos en un fragmento latinoamericano para comprender su posición enunciativa.",
+            "ruta_de_exploracion": {
+              "explorar": "Subrayar giros idiomáticos, ironías y alusiones históricas o territoriales explícitas.",
+              "visual": "Ficha de enunciación: Quién habla / A quién interpela / Qué tradición tensiona.",
+              "produccion": "Nota crítica corta que explique el valor expresivo del fragmento en su contexto."
+            },
+            "para_pensar": [
+              "¿Cómo opera la ironía para cuestionar discursos de autoridad sin enunciarlos de frente?",
+              "¿Qué aporta la tradición ensayística latinoamericana a la lectura crítica actual?"
+            ],
+            "pistas_del_exito": [
+              "Identifica elementos locales, voces y referencias explícitas con precisión.",
+              "Evita atribuir intenciones no respaldadas por el texto."
+            ],
+            "un_refuerzo": "Reescribir en prosa literal una frase irónica del fragmento sin perder su sentido."
+          }
+        }
+      ]
+    },
+    {
+      "periodo_id": 4,
+      "guias_por_componente": [
+        {
+          "componente": "CLT - Conocimiento, Lenguaje y Tecnología",
+          "guia_didactica": {
+            "la_estrategia": "Clínica de Reactivos: Tesis vs. Distractor",
+            "un_reto_sugerido": "Resolver un bloque de 5 preguntas filosóficas tipo Saber 11 y documentar por qué la clave supera a distractores de paráfrasis parcial o extrapolación.",
+            "ruta_de_exploracion": {
+              "explorar": "Identificar el verbo de la pregunta (establece, infiere, objeta, presupone) y anclarlo al párrafo correspondiente.",
+              "visual": "Matriz de descarte: Opción / Tipo de error / Evidencia textual que la invalida.",
+              "produccion": "Justificación escrita de la inferencia más sólida estrictamente respaldada en el texto."
+            },
+            "para_pensar": [
+              "¿Qué distractor suele atraer más a estudiantes con buen vocabulario pero lectura apresurada?",
+              "¿Cómo verificar que una respuesta no depende de opinión externa al fragmento?"
+            ],
+            "pistas_del_exito": [
+              "Evalúa estrategias discursivas y selecciona la inferencia mejor sustentada.",
+              "Aplica el protocolo de lectura crítica bajo restricción de tiempo."
+            ],
+            "un_refuerzo": "Rehacer una pregunta fallida explicando el cambio de criterio."
+          }
+        },
+        {
+          "componente": "EPC - Ética, Política y Ciudadanía Digital",
+          "guia_didactica": {
+            "la_estrategia": "Disertación Cívica: Tesis, Objeción y Cierre",
+            "un_reto_sugerido": "Articular argumentos de distintas secciones de un texto sobre un problema público para redactar una defensa escrita breve y coherente.",
+            "ruta_de_exploracion": {
+              "explorar": "Conectar dos ideas de párrafos distintos (por ejemplo, diagnóstico y condición de validez).",
+              "visual": "Arquitectura de párrafo: Tesis → Evidencia textual → Contraargumento → Cierre.",
+              "produccion": "Disertación breve (180–250 palabras) con postura ética y ciudadana sustentada."
+            },
+            "para_pensar": [
+              "¿Qué fortalece más un argumento: repetir la tesis o responder con honestidad a su mejor objeción?",
+              "¿Cómo sostener corresponsabilidad pública en escenarios de polarización?"
+            ],
+            "pistas_del_exito": [
+              "Articula argumentos de distintas secciones para sostener o refutar una postura.",
+              "Mantiene coherencia conceptual y rigor en la escritura."
+            ],
+            "un_refuerzo": "Revisar conectores de transición entre objeción y réplica en el borrador."
+          }
+        },
+        {
+          "componente": "ECS - Estética, Cultura y Sentido",
+          "guia_didactica": {
+            "la_estrategia": "Síntesis Hermenéutica: Forma, Sentido y Época",
+            "un_reto_sugerido": "Elaborar un comentario crítico final sobre un texto filosófico o cultural breve integrando estructura formal, valoraciones y contexto vigente.",
+            "ruta_de_exploracion": {
+              "explorar": "Contrastarla con la primera lectura del año para identificar qué categorías conceptuales ya domina.",
+              "visual": "Esquema de síntesis: Problema → Recursos discursivos → Valoración → Vigencia.",
+              "produccion": "Comentario final revisado con coevaluación basada en criterios de fidelidad y crítica."
+            },
+            "para_pensar": [
+              "¿Qué lectura filosófica le resulta hoy más útil para interpretar debates reales de su entorno?",
+              "¿Cómo se equilibra la apertura interpretativa con el rigor del texto?"
+            ],
+            "pistas_del_exito": [
+              "Contextualiza y valora críticamente el texto en una síntesis coherente.",
+              "Evita el resumen enciclopédico y prioriza el juicio argumentado."
+            ],
+            "un_refuerzo": "Elaborar una ficha de 3 conceptos clave del glosario con su ejemplo de uso."
+          }
+        }
+      ]
+    }
+  ]
+}
