@@ -1,193 +1,150 @@
-// FILE: js/render-progresion.js | VERSION: v10.8 Stable
+// FILE: js/render-progresion.js | VERSION: v11.0 Spacegec-Nav
 window.ProgresionMotor = (function() {
-  // Estado interno sincronizado con la configuración global
-  let est = { areaId: '', areaNombre: '', gradoCentral: 0, componente: '', tipo: '4_periodos' };
-  
-  const ov = document.getElementById('overlay-progresion');
+  let est = { areaId: '', areaNombre: '', gradoCentral: 0, componente: 'todos', tipo: '4_periodos' };
+
   const txt = document.getElementById('prog-area-txt');
+  const badgeComp = document.getElementById('prog-comp-badge');
+  const lblActual = document.getElementById('prog-grado-actual-lbl');
   const cPr = document.getElementById('cont-grado-prev');
   const cAc = document.getElementById('cont-grado-actual');
   const cNx = document.getElementById('cont-grado-next');
 
-  /**
-   * ABRE EL PANEL DE PROGRESIÓN (Punto de entrada desde UI)
-   */
+  function gradosDisponiblesParaArea() {
+    return window.APP_CONFIG.GRADOS.filter(g => window.APP_CONFIG.esGradoDisponible(est.areaId, g, est.tipo));
+  }
+
+  function escaparHTML(valor) {
+    return String(valor)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
   async function abrir(nom, gr, comp) {
     const config = window.APP_CONFIG.AREAS;
-    // Vinculación dinámica de IDs
-    est.areaId = Object.keys(config).find(k => config[k].nombre === nom);
-    est.areaNombre = nom; 
-    est.gradoCentral = parseInt(gr); 
-    est.componente = comp; // Captura si es "todos" o un nombre específico
-    est.tipo = window.APP_CONFIG.TIPO_MALLA; // Sincronización Bimodal
+    est.areaId = Object.keys(config).find(k => config[k].nombre === nom) || '';
+    est.areaNombre = nom;
+    est.gradoCentral = String(gr);
+    est.componente = comp || 'todos';
+    est.tipo = window.APP_CONFIG.TIPO_MALLA;
 
-    if (ov) ov.classList.add('mostrar-flex');
+    const lista = gradosDisponiblesParaArea();
+    const idx = lista.indexOf(est.gradoCentral);
+    const gradosACargar = [
+      est.gradoCentral,
+      idx > 0 ? lista[idx - 1] : null,
+      idx >= 0 && idx < lista.length - 1 ? lista[idx + 1] : null,
+      lista.includes("1") && Number(est.gradoCentral) <= 0 ? "1" : null
+    ].filter(Boolean);
+
+    await Promise.all(gradosACargar.map(g => asegurarDatosGrado(est.areaId, g)));
     renderizar();
   }
 
-  /**
-   * COORDINA EL DIBUJO DE LAS 3 COLUMNAS DE COMPARACIÓN
-   */
   function renderizar() {
-    const g = est.gradoCentral;
+    const lista = gradosDisponiblesParaArea();
+    const idx = lista.indexOf(String(est.gradoCentral));
+    const grPrev = idx > 0 ? lista[idx - 1] : null;
+    const grAct = idx >= 0 ? lista[idx] : String(est.gradoCentral);
+    const grNext = (idx >= 0 && idx < lista.length - 1) ? lista[idx + 1] : null;
+
     const tituloComp = est.componente === "todos" ? "Todos los Componentes" : est.componente;
-    txt.textContent = `${est.areaNombre.toUpperCase()} - ${tituloComp}`;
-    
-    // Asignación de grados a columnas (Manejo de límites -1 y 11)
-    dibujar(cPr, (g - 1 < -1) ? null : String(g - 1));
-    dibujar(cAc, String(g));
-    dibujar(cNx, (g + 1 > 11) ? null : String(g + 1));
-    
-    // Navegación interna del modal
+    if (txt) txt.textContent = `${est.areaNombre.toUpperCase()}`;
+    if (badgeComp) badgeComp.textContent = tituloComp;
+    if (lblActual) lblActual.textContent = window.APP_CONFIG.getNombreGrado(grAct);
+
+    dibujar(cPr, grPrev);
+    dibujar(cAc, grAct);
+    dibujar(cNx, grNext);
+
     const btnP = document.getElementById('prog-prev');
     const btnN = document.getElementById('prog-next');
-    if (btnP) btnP.disabled = (g <= -1);
-    if (btnN) btnN.disabled = (g >= 11);
+    if (btnP) btnP.disabled = !grPrev;
+    if (btnN) btnN.disabled = !grNext;
   }
 
-  /**
-   * DIBUJA EL CONTENIDO PEDAGÓGICO DE UNA COLUMNA
-   */
   function dibujar(cont, grStr) {
     if (!cont) return;
     const h = cont.previousElementSibling;
     cont.innerHTML = '';
 
-    if (grStr === null) {
-      if (h) h.textContent = "---";
-      cont.innerHTML = '<p style="text-align:center;color:#999;padding-top:20px;">Fin de secuencia curricular.</p>';
+    if (grStr === null || grStr === undefined) {
+      if (h) h.textContent = "Sin grado adicional";
+      cont.innerHTML = '<p style="text-align:center;color:#94A3B8;padding:1.5rem 0;">Fin de la secuencia curricular.</p>';
       return;
     }
 
-    if (h) h.textContent = (grStr === "0" ? "Transición (0)" : (grStr === "-1" ? "Jardín (-1)" : `Grado ${grStr}°`));
-    
-    // Lógica Híbrida v10.8: Preescolar usa DBA, resto usa Estándares
+    if (h) h.textContent = window.APP_CONFIG.getNombreGrado(grStr);
+
     const esPreescolar = (grStr === "0" || grStr === "-1");
     const datos = obtenerDatosCruce(grStr, esPreescolar);
 
     if (datos.length === 0) {
-      cont.innerHTML = '<p style="text-align:center;padding:20px;color:#888;">Sin registros para esta selección.</p>';
-    } else {
-      datos.forEach(texto => {
-        const d = document.createElement('div');
-        d.className = 'prog-estandar-item';
-        
-        // Formateo de Badges para Progresión
-        const parts = texto.split(':');
-        if (parts.length > 1 && parts[0].trim().length < 30) {
-           d.innerHTML = `<span class="badge-id">${parts[0].trim()}</span><div style="margin-top:8px;">${parts.slice(1).join(':').trim()}</div>`;
-        } else {
-           d.innerHTML = texto;
-        }
-        cont.appendChild(d);
-      });
+      cont.innerHTML = '<p style="text-align:center;padding:1.5rem 0;color:#64748B;">Sin registros para esta selección.</p>';
+      return;
     }
+
+    datos.forEach(texto => {
+      const d = document.createElement('div');
+      d.className = 'prog-estandar-item';
+      const idxSep = texto.indexOf(':');
+      if (idxSep > 0 && idxSep < 30) {
+        d.innerHTML = `<span class="badge-id">${escaparHTML(texto.slice(0, idxSep).trim())}</span><div style="margin-top:6px;">${escaparHTML(texto.slice(idxSep + 1).trim())}</div>`;
+      } else {
+        d.textContent = texto;
+      }
+      cont.appendChild(d);
+    });
   }
 
-  /**
-   * EXTRAE Y CRUZA DATOS DESDE window.MallasData
-   */
   function obtenerDatosCruce(grStr, esPre) {
     const llaveArea = normalizarTexto(est.areaNombre);
     const malla = window.MallasData[llaveArea]?.[grStr]?.[est.tipo];
-    
     if (!malla || !malla.periodos) return [];
-    
-    let resultados = [];
-    const nomCompBuscado = normalizarTexto(est.componente);
 
-    // Iteración sobre objeto de periodos (Estructura B Académica)
+    const resultados = [];
+    const nomCompBuscado = normalizarTexto(est.componente);
+    const gradoNum = Number(est.gradoCentral);
+
     Object.values(malla.periodos).forEach(listaItems => {
-      if (Array.isArray(listaItems)) {
-        listaItems.forEach(item => {
-          const nomItem = normalizarTexto(item.componente || item.competencia);
-          
-          // CRITERIOS DE FILTRADO (Soporta "Todos")
-          const esMismoComp = (nomCompBuscado === "todos" || nomItem === nomCompBuscado);
-          
-          // Lógica de Puente Pedagógico: Grado 1 permite ver estándares 
-          // aunque el origen sea preescolar para ver la evolución.
-          if (esMismoComp || (est.gradoCentral <= 0 && grStr === "1")) {
-            const contenido = esPre ? item.dba : item.estandar;
-            if (contenido) {
-              if (Array.isArray(contenido)) resultados.push(...contenido);
-              else resultados.push(contenido);
-            }
+      if (!Array.isArray(listaItems)) return;
+      listaItems.forEach(item => {
+        const nomItem = normalizarTexto(item.componente || item.competencia);
+        const esMismoComp = (nomCompBuscado === "todos" || nomItem === nomCompBuscado);
+
+        if (esMismoComp || (gradoNum <= 0 && grStr === "1")) {
+          const contenido = esPre ? (item.dba || item.estandar) : item.estandar;
+          if (contenido) {
+            if (Array.isArray(contenido)) resultados.push(...contenido);
+            else resultados.push(contenido);
           }
-        });
-      }
+        }
+      });
     });
 
-    // Limpieza de duplicados y vacíos
     return [...new Set(resultados)].filter(t => t && String(t).trim() !== "");
   }
 
-  // BOTONES DE CIERRE Y NAVEGACIÓN
-  const bCerrar = document.getElementById('btn-cerrar-progresion');
-  if (bCerrar) bCerrar.onclick = () => ov.classList.remove('mostrar-flex');
-  
+  async function moverPaso(delta) {
+    const lista = gradosDisponiblesParaArea();
+    const idx = lista.indexOf(String(est.gradoCentral));
+    const nuevoIdx = idx + delta;
+    if (nuevoIdx < 0 || nuevoIdx >= lista.length) return;
+
+    const nuevoGrado = lista[nuevoIdx];
+    window.RenderEngine.setCargando(true);
+    await abrir(est.areaNombre, nuevoGrado, est.componente);
+    window.RenderEngine.setCargando(false);
+  }
+
   const bPrev = document.getElementById('prog-prev');
-  if (bPrev) {
-    bPrev.onclick = async () => { 
-      if (est.gradoCentral > -1) {
-        est.gradoCentral--; 
-        window.RenderEngine.setCargando(true);
-        // Carga dinámica bimodal de grados adyacentes
-        await asegurarDatosGrado(est.areaId, est.gradoCentral - 1); 
-        renderizar();
-        window.RenderEngine.setCargando(false);
-      }
-    };
-  }
-  
+  if (bPrev) bPrev.onclick = () => moverPaso(-1);
+
   const bNext = document.getElementById('prog-next');
-  if (bNext) {
-    bNext.onclick = async () => { 
-      if (est.gradoCentral < 11) {
-        est.gradoCentral++; 
-        window.RenderEngine.setCargando(true);
-        await asegurarDatosGrado(est.areaId, est.gradoCentral + 1); 
-        renderizar();
-        window.RenderEngine.setCargando(false);
-      }
-    };
-  }
-// --- LÓGICA NATIVA DE IMPRESIÓN/PDF PARA PROGRESIÓN ---
-  const btnImprimirProg = document.getElementById('btn-imprimir-progresion');
-  
-  if (btnImprimirProg) {
-    btnImprimirProg.onclick = () => {
-      // Reutilizamos el contenedor de fecha de tu print-engine
-      const fechaTxt = document.getElementById('print-fecha-txt');
-      
-      if (fechaTxt) {
-        const ahora = new Date();
-        const fechaFormateada = ahora.toLocaleDateString() + ' ' + ahora.toLocaleTimeString();
-        const tituloComp = est.componente === "todos" ? "Todos los Componentes" : est.componente;
+  if (bNext) bNext.onclick = () => moverPaso(1);
 
-        // Población del encabezado oculto con los datos del estado (est)
-        fechaTxt.innerHTML = `
-          <strong>REPORTE DE PROGRESIÓN DE ESTÁNDARES</strong><br>
-          <strong>ÁREA:</strong> ${est.areaNombre.toUpperCase()} | 
-          <strong>GRADO CENTRAL:</strong> ${est.gradoCentral} | 
-          <strong>COMPONENTE:</strong> ${tituloComp}<br>
-          <strong>FECHA DE CONSULTA:</strong> ${fechaFormateada}
-        `;
-      }
-
-      // 1. Añadimos una clase temporal al body para aislar el CSS
-      document.body.classList.add('imprimiendo-progresion');
-
-      // 2. Disparo del diálogo de impresión (manteniendo tus 400ms de sincronía)
-      setTimeout(() => {
-        window.print();
-        
-        // 3. Limpieza de la clase al terminar
-        setTimeout(() => {
-          document.body.classList.remove('imprimiendo-progresion');
-        }, 500); // Pequeño delay adicional para asegurar que el diálogo ya se abrió
-      }, 400);
-    };
-  }
-  return { abrir };
+  return {
+    abrir,
+    getEstado: () => ({ ...est })
+  };
 })();

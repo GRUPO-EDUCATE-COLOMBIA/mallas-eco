@@ -48,12 +48,16 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const pData = JSON.parse(persistencia);
                 if (String(pData.grado) === String(grado)) socioData = pData.data;
             }
-            const [resDic, resTal] = await Promise.all([
+            const [resDic, resTal, resSocioFallback] = await Promise.all([
                 fetch(`data/diccionario/${grado}_diccionario.json?v=${Date.now()}`),
-                fetch(`data/diccionario/${grado}_talleres.json?v=${Date.now()}`)
+                fetch(`data/diccionario/${grado}_talleres.json?v=${Date.now()}`),
+                socioData ? Promise.resolve(null) : fetch(`data/Socioemocional/Socioemocional_${grado}_4_periodos.json?v=${Date.now()}`)
             ]);
             if (resDic.ok) diccionarioData = await resDic.json();
             if (resTal.ok) talleresData = await resTal.json();
+            if (!socioData && resSocioFallback && resSocioFallback.ok) {
+                socioData = await resSocioFallback.json();
+            }
         } catch (e) { console.error("Error", e); }
     }
 
@@ -114,7 +118,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                 <div class="taller-section-block">
                     <strong>🎯 PROPÓSITO DE LA EXPERIENCIA</strong>
-                    <p style="font-size:1.5rem; font-weight:500;">${validarCampo(t.proposito_experiencia)}</p>
+                    <p style="font-size:1.05rem; font-weight:500;">${validarCampo(t.proposito_experiencia)}</p>
                 </div>
 
                 <div class="taller-grid-split">
@@ -156,8 +160,21 @@ document.addEventListener('DOMContentLoaded', async () => {
             else renderizarTaller(parseInt(btn.dataset.content.split('-')[1]));
             window.scrollTo({top: 0, behavior: 'smooth'});
         };
-        btnCerrar.onclick = () => window.close();
-        btnImprimir.onclick = () => window.print();
+        btnCerrar.onclick = () => {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                window.location.href = 'index.html';
+            }
+        };
+        btnImprimir.onclick = () => {
+            const fechaDic = document.getElementById('print-fecha-txt-dic');
+            if (fechaDic) {
+                const ahora = new Date();
+                fechaDic.innerHTML = `<strong>GRADO:</strong> ${gTxt} | <strong>PERIODO:</strong> ${periodo}° | <strong>FECHA DE CONSULTA:</strong> ${ahora.toLocaleDateString()} ${ahora.toLocaleTimeString()}`;
+            }
+            window.print();
+        };
     }
     init();
 });

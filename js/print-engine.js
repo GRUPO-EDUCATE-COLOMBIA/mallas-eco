@@ -1,35 +1,38 @@
-// FILE: js/print-engine.js | VERSION: v7.8 Stable
-
+// FILE: js/print-engine.js | VERSION: v11.0 Spacegec-Nav
 document.addEventListener('DOMContentLoaded', () => {
   const btnImprimir = document.getElementById('btn-imprimir');
-  
+
   if (btnImprimir) {
     btnImprimir.addEventListener('click', () => {
-      // 1. Captura de metadatos de los selectores
-      const areaSelect = document.getElementById('area');
-      const gradoSelect = document.getElementById('grado');
-      const periodoSelect = document.getElementById('periodo');
-      
-      const fechaTxt = document.getElementById('print-fecha-txt');
-      
-      // 2. Obtención de textos seleccionados
-      const areaNom = areaSelect.options[areaSelect.selectedIndex]?.text || "No especificada";
-      const gradoNom = gradoSelect.options[gradoSelect.selectedIndex]?.text || "No especificado";
-      const periodoNom = periodoSelect.options[periodoSelect.selectedIndex]?.text || "";
-      
-      const ahora = new Date();
-      const fechaFormateada = ahora.toLocaleDateString() + ' ' + ahora.toLocaleTimeString();
+      const estado = window.AppNavigator?.obtenerEstado?.();
+      if (!estado || !estado.area || estado.grado === '') return;
 
-      // 3. Población del encabezado oculto
+      const areaCfg = window.APP_CONFIG.AREAS[estado.area];
+      const areaNom = areaCfg?.nombre || 'No especificada';
+      const gradoNom = window.APP_CONFIG.getNombreGrado(estado.grado);
+      const fechaTxt = document.getElementById('print-fecha-txt');
+      const ahora = new Date();
+      const fechaFormateada = `${ahora.toLocaleDateString()} ${ahora.toLocaleTimeString()}`;
+
+      const tituloVista = estado.vista === 'progresion'
+        ? 'REPORTE DE PROGRESIÓN DE ESTÁNDARES'
+        : (estado.vista === 'eco' ? 'DICCIONARIO Y TALLERES ECO' : 'FICHA CURRICULAR Y GUÍA DIDÁCTICA');
+
       if (fechaTxt) {
-          fechaTxt.innerHTML = `<strong>ÁREA:</strong> ${areaNom} | <strong>GRADO:</strong> ${gradoNom} | <strong>PERIODO:</strong> ${periodoNom} <br> <strong>FECHA DE CONSULTA:</strong> ${fechaFormateada}`;
+        fechaTxt.innerHTML = `
+          <strong>${tituloVista}</strong><br>
+          <strong>ÁREA:</strong> ${areaNom} | <strong>GRADO:</strong> ${gradoNom} | <strong>PERIODO:</strong> ${estado.periodo}° (${estado.modalidad}P)<br>
+          <strong>FECHA DE CONSULTA:</strong> ${fechaFormateada}
+        `;
       }
 
-      // 4. Disparo del diálogo de impresión con pequeña espera para sincronía
+      if (estado.vista === 'malla') {
+        document.querySelectorAll('.ficha-dce-details').forEach(d => { d.open = true; });
+      }
+
       setTimeout(() => {
-          window.print();
-      }, 400);
+        window.print();
+      }, 250);
     });
   }
 });
-// END OF FILE: js/print-engine.js | VERSION: v7.8 Stable

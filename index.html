@@ -1,128 +1,226 @@
-<!-- FILE: index.html | VERSION: v10.6 Stable -->
+<!-- FILE: index.html | VERSION: 2027.01 -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mallas Curriculares Nacionales - GEC</title>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Mallas Curriculares Nacionales - ECO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2027.01.1">
 </head>
 <body id="body-eco">
-  
-  <header id="header-principal" class="no-print">
-    <h1>Mallas Curriculares Nacionales</h1>
-    <p>Grupo Edúcate Colombia - Dirección de Pedagogía</p>
-  </header>
 
-  <main id="main-eco">
-    <!-- MARCA DE AGUA SOBRE EL TEXTO (v10.6) -->
-    <div class="watermark-print">GRUPO EDÚCATE COLOMBIA <br> COPIA PARA ESTUDIO</div>
-
-    <div id="print-header" class="print-only-header">
-      <h1 style="font-size: 2.2rem; margin-bottom: 5px;">GRUPO EDÚCATE COLOMBIA</h1>
-      <h2 style="font-size: 1.6rem; margin-bottom: 5px; text-transform: uppercase;">Mallas Curriculares Nacionales</h2>
-      <h3 style="font-size: 1.2rem; font-weight: 400; margin-bottom: 15px;">Dirección de Pedagogía</h3>
-      <p id="print-fecha-txt" style="border-top: 1px solid #000; padding-top: 10px;"></p>
-    </div>
-
-    <section id="filtros" class="filtros no-print">
-      <div class="filtro-grupo">
-        <label>Mallas a</label>
-        <div class="radios-periodos">
-          <label><input type="radio" name="periodos" value="3"> 3 P.</label>
-          <label><input type="radio" name="periodos" value="4" checked> 4 P.</label>
+  <!-- BARRA SUPERIOR COMPACTA -->
+  <header id="topbar-mallas" class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <img src="assets/logo-principal.png" alt="Grupo Edúcate Colombia" class="brand-logo" draggable="false">
+        <div class="brand-divider"></div>
+        <div class="brand-copy">
+          <h1>Mallas Curriculares Nacionales</h1>
+          <span class="brand-subtitle">Dirección de Pedagogía · Proyecto ECO</span>
         </div>
       </div>
 
-      <div class="filtro-grupo">
-        <label for="area">ÁREA</label>
-        <select id="area">
-          <option value="">Seleccionar</option>
-          <option value="matematicas">Matemáticas</option>
-          <option value="lenguaje">Lenguaje</option>
-          <option value="ciencias-sociales">Ciencias Sociales</option>
-          <option value="ciencias-naturales">Ciencias Naturales</option>
-          <option value="ingles">Inglés</option>
-           <option value="filosofia">Filosofía</option>
-          <option value="proyecto-socioemocional">Proyecto Socioemocional</option>
-        </select>
+      <div class="topbar-actions">
+        <button type="button" id="btn-version-info" class="version-badge-btn" title="Ver detalle de la última actualización">
+          <span class="version-dot" aria-hidden="true"></span>
+          <span id="version-badge-text">Versión 2027.01 · Dic-30-2026</span>
+        </button>
+
+        <div class="segmented-control" role="group" aria-label="Modalidad de periodos">
+          <button type="button" class="seg-btn" data-periodos="3">3 Periodos</button>
+          <button type="button" class="seg-btn active" data-periodos="4">4 Periodos</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- DOCK DE NAVEGACIÓN RÁPIDA (1-2 CLICS) -->
+  <section id="nav-dock" class="nav-dock no-print" aria-label="Navegación curricular rápida">
+    <div class="nav-dock-inner">
+      <div class="dock-row dock-row-areas">
+        <span class="dock-label">Área</span>
+        <div id="area-pills" class="areas-grid-2rows" role="radiogroup" aria-label="Áreas académicas"></div>
       </div>
 
-      <div class="filtro-grupo">
-        <label for="grado">GRADO</label>
-        <select id="grado" disabled><option value="">Seleccionar</option></select>
-      </div>
+      <div class="dock-row dock-row-split">
+        <div class="dock-group dock-group-grados">
+          <span class="dock-label">Grado</span>
+          <div id="grado-pills" class="pills-scroll" role="tablist" aria-label="Grados"></div>
+        </div>
 
-      <div class="filtro-grupo">
-        <label for="periodo">PERÍODO</label>
-        <select id="periodo" disabled><option value="">Seleccionar</option></select>
+        <div class="dock-group dock-group-periodos">
+          <span class="dock-label">Periodo</span>
+          <div id="periodo-pills" class="periodo-segmented" role="tablist" aria-label="Periodos"></div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="filtro-grupo">
-        <label for="componente">COMPONENTE</label>
-        <select id="componente" disabled><option value="todos">Todos</option></select>
-      </div>
+  <main id="main-eco">
+    <!-- MARCA DE AGUA PARA IMPRESIÓN -->
+    <div class="watermark-print">GRUPO EDÚCATE COLOMBIA <br> COPIA PARA ESTUDIO</div>
 
-      <div class="botones-container">
-        <button id="btn-buscar" class="btn-buscar">🔍 Consultar</button>
-        <button id="btn-progresion" class="btn-progresion" disabled>Progresión de estándares</button>
-      </div>
-    </section>
-
-    <div id="loading-overlay" class="loading-overlay no-print">
-      <div class="spinner"></div>
-      <p>Procesando información...</p>
+    <div id="print-header" class="print-only-header">
+      <h1>GRUPO EDÚCATE COLOMBIA</h1>
+      <h2>Mallas Curriculares Nacionales · Dirección de Pedagogía</h2>
+      <p id="print-fecha-txt"></p>
     </div>
 
-    <section id="resultados-principal" class="resultados">
-      <div id="herramientas-resultados" class="contenedor-herramientas-reporte no-print">
-        <div id="indicador-periodo" class="indicador-periodo"></div>
-        <button id="btn-imprimir" class="btn-secundario">🖨️ Generar Ficha de Consulta</button>
+    <!-- ESTADO INICIAL: INICIO RÁPIDO EN 1 CLIC -->
+    <section id="estado-inicial" class="welcome-panel no-print">
+      <div class="welcome-header">
+        <span class="welcome-kicker">Consulta Curricular Ágil</span>
+        <h2>Selecciona un área para comenzar</h2>
+        <p>Elige el área y el grado en la barra superior o haz clic en una tarjeta para cargar la malla, guía didáctica y recursos ECO sin pasos adicionales.</p>
       </div>
-      <div id="contenedor-malla" class="tabla-body"></div>
+      <div id="welcome-areas-grid" class="welcome-areas-grid"></div>
+    </section>
+
+    <!-- OVERLAY DE CARGA -->
+    <div id="loading-overlay" class="loading-overlay no-print">
+      <div class="spinner"></div>
+      <p>Cargando información curricular...</p>
+    </div>
+
+    <!-- ESPACIO DE TRABAJO UNIFICADO -->
+    <section id="resultados-principal" class="resultados">
+      <!-- BARRA DE CONTEXTO, PESTAÑAS DE VISTA E IMPRESIÓN -->
+      <div id="workspace-bar" class="workspace-bar no-print">
+        <div id="contexto-activo" class="contexto-activo"></div>
+
+        <div class="workspace-controls">
+          <nav id="view-tabs" class="view-tabs" role="tablist" aria-label="Vistas del espacio de trabajo">
+            <button type="button" class="view-tab active" data-view="malla" role="tab" aria-selected="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Malla y Guía</span>
+            </button>
+            <button type="button" class="view-tab" data-view="eco" role="tab" aria-selected="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              <span>Diccionario y Talleres ECO</span>
+            </button>
+            <button type="button" class="view-tab" data-view="progresion" role="tab" aria-selected="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              <span>Progresión de Estándares</span>
+            </button>
+          </nav>
+
+          <button type="button" id="btn-imprimir" class="btn-workspace-print" disabled title="Imprimir o guardar PDF de la vista actual">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>Imprimir Ficha</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- VISTA 1: MALLA CURRICULAR Y GUÍA DIDÁCTICA -->
+      <div id="vista-malla" class="workspace-view active">
+        <div id="malla-toolbar" class="malla-toolbar no-print">
+          <div id="componente-pills" class="componente-pills" role="tablist" aria-label="Filtrar por componente"></div>
+          <button type="button" id="btn-toggle-guias" class="btn-subtle" title="Expandir o contraer todas las guías didácticas">
+            Contraer guías
+          </button>
+        </div>
+
+        <div id="contenedor-malla" class="contenedor-malla"></div>
+        <div id="resumen-eco-periodo" class="resumen-eco-periodo"></div>
+      </div>
+
+      <!-- VISTA 2: DICCIONARIO Y TALLERES ECO INTEGRADOS (SIN SALIR DEL IFRAME) -->
+      <div id="vista-eco" class="workspace-view">
+        <div class="eco-toolbar no-print">
+          <div id="eco-subtabs" class="eco-subtabs" role="tablist" aria-label="Recursos ECO del periodo">
+            <button type="button" class="eco-subtab active" data-eco-tab="diccionario">Diccionario del Periodo</button>
+            <button type="button" class="eco-subtab" data-eco-tab="taller-1">Taller 1</button>
+            <button type="button" class="eco-subtab" data-eco-tab="taller-2">Taller 2</button>
+            <button type="button" class="eco-subtab" data-eco-tab="taller-3">Taller 3</button>
+          </div>
+          <button type="button" id="btn-volver-malla-eco" class="btn-subtle">← Volver a la Malla</button>
+        </div>
+
+        <div id="eco-content-display" class="eco-content-display"></div>
+      </div>
+
+      <!-- VISTA 3: PROGRESIÓN DE ESTÁNDARES INTEGRADA -->
+      <div id="vista-progresion" class="workspace-view">
+        <div class="progresion-bar no-print">
+          <div class="progresion-title-wrap">
+            <h2 id="prog-area-txt">PROGRESIÓN DE APRENDIZAJES</h2>
+            <span id="prog-comp-badge" class="prog-comp-badge">Todos los Componentes</span>
+          </div>
+          <div class="progresion-controls">
+            <div class="progresion-stepper">
+              <button type="button" id="prog-prev" class="btn-step" title="Grado anterior">← Anterior</button>
+              <span id="prog-grado-actual-lbl" class="step-label">Grado</span>
+              <button type="button" id="prog-next" class="btn-step" title="Grado siguiente">Siguiente →</button>
+            </div>
+            <button type="button" id="btn-volver-malla-prog" class="btn-subtle">← Volver a la Malla</button>
+          </div>
+        </div>
+
+        <div class="progresion-columnas">
+          <div class="col-prog" id="col-grado-prev">
+            <div class="col-header">Anterior</div>
+            <div id="cont-grado-prev" class="col-content"></div>
+          </div>
+          <div class="col-prog actual" id="col-grado-actual">
+            <div class="col-header">Actual</div>
+            <div id="cont-grado-actual" class="col-content"></div>
+          </div>
+          <div class="col-prog" id="col-grado-next">
+            <div class="col-header">Siguiente</div>
+            <div id="cont-grado-next" class="col-content"></div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <!-- MODAL PROGRESIÓN -->
-  <div id="overlay-progresion" class="overlay-progresion no-print">
-    <div class="progresion-container">
-      <div class="progresion-header">
-        <h2 id="prog-area-txt">PROGRESIÓN DE APRENDIZAJES</h2>
-            <div class="botones-container">
-              <button id="btn-imprimir-progresion" class="btn-exportar">🖨️ Imprimir / Guardar PDF</button>
-              <button id="btn-cerrar-progresion" class="btn-cerrar-overlay">Cerrar</button>
-            </div>
-</div>
-      <div class="progresion-navegacion">
-        <button id="prog-prev" class="btn-nav">←</button>
-        <span class="info-ciclo">Secuencia Curricular</span>
-        <button id="prog-next" class="btn-nav">→</button>
+  <!-- VENTANA DE ACTUALIZACIÓN DE MALLA -->
+  <div id="modal-actualizacion" class="modal-ventana-overlay no-print" role="dialog" aria-modal="true" aria-labelledby="modal-act-titulo">
+    <div class="modal-ventana">
+      <div class="modal-ventana-header">
+        <div class="modal-ventana-titlebar">
+          <span class="ventana-dot" aria-hidden="true"></span>
+          <h2 id="modal-act-titulo">Actualización: 2027.01</h2>
+        </div>
+        <span id="modal-act-fecha" class="modal-ventana-fecha">Dic-30-2026</span>
       </div>
-      <div class="progresion-columnas">
-        <div class="col-prog" id="col-grado-prev"><div class="col-header">Anterior</div><div id="cont-grado-prev" class="col-content"></div></div>
-        <div class="col-prog actual" id="col-grado-actual"><div class="col-header">Actual</div><div id="cont-grado-actual" class="col-content"></div></div>
-        <div class="col-prog" id="col-grado-next"><div class="col-header">Siguiente</div><div id="cont-grado-next" class="col-content"></div></div>
+      <div class="modal-ventana-body">
+        <p id="modal-act-contenido" class="modal-ventana-texto"></p>
+      </div>
+      <div class="modal-ventana-footer">
+        <button type="button" id="btn-cerrar-actualizacion" class="btn-ventana-cerrar">Cerrar</button>
       </div>
     </div>
   </div>
 
-  <div id="modal-notificacion" class="modal-notificacion no-print">
+  <!-- MODAL DE NOTIFICACIÓN / SEGURIDAD -->
+  <div id="modal-notificacion" class="modal-notificacion no-print" role="alertdialog" aria-modal="true" aria-labelledby="modal-titulo">
     <div class="modal-notificacion-contenido">
-      <span class="modal-icono">⚠️</span>
-      <h2 id="modal-titulo">Atención</h2>
+      <div class="modal-icono">🛡️</div>
+      <h2 id="modal-titulo">Contenido Protegido</h2>
       <p id="modal-mensaje"></p>
-      <button id="btn-cerrar-modal" class="btn-buscar">Entendido</button>
+      <button type="button" id="btn-cerrar-modal" class="btn-modal-ok">Entendido</button>
     </div>
   </div>
 
-  <button id="btn-top" class="btn-top no-print">↑</button>
+  <button type="button" id="btn-top" class="btn-top no-print" title="Volver arriba" aria-label="Volver arriba">↑</button>
 
-  <script src="js/config.js"></script>
-  <script src="js/data-loader.js"></script>
-  <script src="js/render-engine.js"></script>
-  <script src="js/render-progresion.js"></script>
-  <script src="js/ui-filtros.js"></script>
-  <script src="js/print-engine.js"></script>
+  <script>
+    // VARIABLE DE ACTUALIZACIÓN DE LA MALLA (editar aquí en futuras versiones)
+    var MALLA_VERSION = "2027.01";
+    var MALLA_FECHA_ACTUALIZACION = "Dic-30-2026";
+    var MALLA_ACTUALIZACION = "Interfaz web contemporáneo, Botones para selección de áreas, mejoras en el despliegue de contenido curricular. La cátedra socioemocional se muestra en la misma ventana de información. La impresión de Fichas fue definida para hoja tamaño carta. Inclusión del área de filosofía. Actualización de Ciencias Naturales en grado 7.° periodos I, II y III.";
+  </script>
+  <script src="js/security-guard.js?v=2027.01.1"></script>
+  <script src="js/config.js?v=2027.01.1"></script>
+  <script src="js/data-loader.js?v=2027.01.1"></script>
+  <script src="js/render-engine.js?v=2027.01.1"></script>
+  <script src="js/render-progresion.js?v=2027.01.1"></script>
+  <script src="js/ui-filtros.js?v=2027.01.1"></script>
+  <script src="js/print-engine.js?v=2027.01.1"></script>
 </body>
 </html>
